@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body{
+    background-color: red;
+}
+
 section{
     background-color: black;
     display: grid;
@@ -21,4 +25,5 @@ section>div{
 #div1{
     grid-column: 1/3;
     grid-row: span 3;
+
 }
