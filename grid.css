@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    background-color: black;
+    display: grid;
+    grid-template-columns: 20% 20% 20%;
+    grid-template-rows: 100px 100px 100px 100px;
+    justify-content: space-around;
+    align-content: space-between;
+    height: 100vh;
+}
+
+section>div{
+    background-color: blue;
+}
+
+#div1{
+    grid-column: 1/3;
+    grid-row: span 3;
+}
